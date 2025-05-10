@@ -1,0 +1,11 @@
+
+[project]
+name = "envkeyring"
+version = "0.0.1"
+authors = [{name = "Aaron", email = "azoezfluw5286@outlook.com"}]
+description = "Tiny local env secrets manager"
+readme = "README.md"
+requires-python = ">=3.9"
+
+[project.scripts]
+envkey = "envkeyring.cli:main"

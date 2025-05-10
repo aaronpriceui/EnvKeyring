@@ -1,0 +1,11 @@
+.pytest_cache/
+.env
+.idea/
+.venv/
+.coverage
+dist/
+.DS_Store
+__pycache__/
+build/
+*.pyc
+AGENTS.md

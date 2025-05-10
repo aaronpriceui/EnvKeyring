@@ -1,0 +1,15 @@
+
+# EnvKeyring
+
+A tiny CLI for managing per-project environment secrets locally.
+
+- Stores entries in an encrypted file per project
+- CRUD for keys with namespacing
+- Simple TOTP helper for API tokens that rotate
+- Zero external dependencies; pure Python
+
+Roadmap
+- Basic file backend (v0)
+- CLI with subcommands (v0)
+- Optional keyring integration (later)
+- Tests and docs
