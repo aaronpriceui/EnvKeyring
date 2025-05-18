@@ -13,3 +13,9 @@ Roadmap
 - CLI with subcommands (v0)
 - Optional keyring integration (later)
 - Tests and docs
+
+Usage
+
+- `envkey set app api_key abc123`
+- `envkey get app api_key`
+- `envkey ls`
