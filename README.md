@@ -19,3 +19,6 @@ Usage
 - `envkey set app api_key abc123`
 - `envkey get app api_key`
 - `envkey ls`
+
+TOTP
+Use `envkeyring.totp.totp(secret)` to generate a code.
