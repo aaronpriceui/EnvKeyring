@@ -9,3 +9,6 @@ requires-python = ">=3.9"
 
 [project.scripts]
 envkey = "envkeyring.cli:main"
+
+[tool.pytest.ini_options]
+addopts = "-q"
