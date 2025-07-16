@@ -22,3 +22,7 @@ Usage
 
 TOTP
 Use `envkeyring.totp.totp(secret)` to generate a code.
+
+Notes
+- Data is base64-encoded only in v0.
+- Consider real encryption for v1.
